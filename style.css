@@ -138,6 +138,7 @@ header {
     width: 100%;
     display: flex;
     background-color: #FDFFF5;
+    color: #1A2422;
     border-radius: 12px;
     padding: 20px;
     flex-direction: column;

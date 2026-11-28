@@ -104,6 +104,7 @@
     .catalog_search input {
         flex: 1;
         width: auto;
+        min-width: 0;
     }
 
     .main_products {
