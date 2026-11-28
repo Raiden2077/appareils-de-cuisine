@@ -1,0 +1,39 @@
+.collections_list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+}
+
+.collection_card {
+    height: 100%;
+    color: #1A2422;
+}
+
+.collection_card h2 {
+    font-size: 26px;
+}
+
+.collection_card p {
+    flex: 1;
+    line-height: 1.5;
+}
+
+.collection_card .btn_link {
+    align-self: flex-start;
+}
+
+@media (max-width: 768px) {
+    .collections_list {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .collection_card h2 {
+        font-size: 22px;
+    }
+
+    .collection_card .btn_link {
+        align-self: stretch;
+    }
+}

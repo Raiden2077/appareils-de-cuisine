@@ -1,0 +1,65 @@
+.slogan {
+    font-family: var(--font-heading);
+    font-size: 24px;
+}
+
+.contacts_layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: start;
+}
+
+.contacts_info address {
+    font-style: normal;
+}
+
+.contacts_list {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 20px 30px;
+}
+
+.contacts_list dt {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.contacts_list dd {
+    font-weight: 600;
+    margin-left: 0;
+}
+
+.contacts_list a {
+    color: var(--accent-color);
+    text-decoration: none;
+}
+
+.contacts_list a:hover {
+    opacity: 0.7;
+}
+
+@media (max-width: 1024px) {
+    .contacts_layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .slogan {
+        font-size: 18px;
+    }
+
+    .contacts_list {
+        grid-template-columns: 1fr;
+        gap: 4px 0;
+    }
+
+    .contacts_list dt {
+        font-size: 13px;
+        color: var(--accent-color);
+    }
+
+    .contacts_list dd {
+        margin-bottom: 12px;
+    }
+}

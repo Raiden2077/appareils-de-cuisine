@@ -1,0 +1,9 @@
+.git/
+.gitignore
+.venv/
+.env
+database/__pycache__/
+database/*.db
+__pycache__/
+*.pyc
+*.db

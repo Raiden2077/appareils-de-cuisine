@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Контакты — Appareils de Cuisine</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="contacts_style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+    <header>
+        <div class="top_bar">
+            <div class="logo"><a href="index.html"><img src="assets/logo.svg" alt="Логотип Appareils de Cuisine"> APPAREILS DE CUISINE</a></div>
+            <div class="icons">
+                <a href="cart.html" class="icon" aria-label="Корзина">
+                    <svg viewBox="0 0 24 24" width="24" height="24">
+                        <circle cx="7" cy="22" r="2"/>
+                        <circle cx="17" cy="22" r="2"/>
+                        <path d="M22.984,6.018A3.675,3.675,0,0,0,20.364,5H5.654L5.391,2.938A3.328,3.328,0,0,0,2.087,0H1.5A1.5,1.5,0,0,0,0,1.5H0A1.5,1.5,0,0,0,1.5,3h.587a.331.331,0,0,1,.326.3l1.5,11.759A3.327,3.327,0,0,0,7.217,18H17.339a5.5,5.5,0,0,0,5.3-4.042l1.246-4.531A3.489,3.489,0,0,0,22.984,6.018ZM19.75,13.163A2.508,2.508,0,0,1,17.339,15H7.217a.329.329,0,0,1-.325-.3L6.037,8H20.514A.5.5,0,0,1,21,8.632Z"/>
+                    </svg>
+                </a>
+                <a href="catalog.html" class="icon" aria-label="Поиск по каталогу">
+                    <svg viewBox="0 0 513.749 513.749" width="24" height="24">
+                        <path d="M504.352,459.061l-99.435-99.477c74.402-99.427,54.115-240.344-45.312-314.746S119.261-9.277,44.859,90.15S-9.256,330.494,90.171,404.896c79.868,59.766,189.565,59.766,269.434,0l99.477,99.477c12.501,12.501,32.769,12.501,45.269,0c12.501-12.501,12.501-32.769,0-45.269L504.352,459.061z M225.717,385.696c-88.366,0-160-71.634-160-160s71.634-160,160-160s160,71.634,160,160C385.623,314.022,314.044,385.602,225.717,385.696z"/>
+                    </svg>
+                </a>
+                <a href="user.html" class="icon" aria-label="Личный кабинет">
+                    <svg viewBox="0 0 24 24" width="24" height="24">
+                        <path d="M21,24H18V19a2,2,0,0,0-2-2H8a2,2,0,0,0-2,2v5H3V19a5.006,5.006,0,0,1,5-5h8a5.006,5.006,0,0,1,5,5Z"/>
+                        <path d="M12,12a6,6,0,1,1,6-6A6.006,6.006,0,0,1,12,12Zm0-9a3,3,0,1,0,3,3A3,3,0,0,0,12,3Z"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+
+        <nav class="main_nav">
+            <ul>
+                <li><a href="catalog.html">КАТАЛОГ</a></li>
+                <li><a href="collection.html">КОЛЛЕКЦИИ</a></li>
+                <li><a href="about.html">О БРЕНДЕ</a></li>
+                <li><a href="contacts.html">КОНТАКТЫ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="page contacts_page">
+        <h1>Контакты</h1>
+        <p class="slogan">Совершенство функции и формы</p>
+
+        <div class="contacts_layout">
+            <section class="form_card contacts_info">
+                <h2>Как нас найти</h2>
+                <address>
+                    <dl class="contacts_list">
+                        <dt>Адрес</dt>
+                        <dd>Санкт-Петербург, улица Пушкина, дом Колотушкина</dd>
+
+                        <dt>Телефон</dt>
+                        <dd><a href="tel:+78120000000">+7 (812) 000-00-00</a></dd>
+
+                        <dt>Почта</dt>
+                        <dd><a href="mailto:info@appareils.example">info@appareils.example</a></dd>
+
+                        <dt>Режим работы</dt>
+                        <dd>Пн–Пт: 10:00–20:00<br>Сб–Вс: 11:00–18:00</dd>
+                    </dl>
+                </address>
+            </section>
+
+            <section class="form_card">
+                <h2>Напишите нам</h2>
+                <form action="#" method="post" novalidate data-validated
+                      data-success="Спасибо! Сообщение проверено и принято.">
+                    <div class="form_field">
+                        <label for="fb_name">Имя</label>
+                        <input type="text" id="fb_name" name="name" placeholder="Как к вам обращаться"
+                               data-validate="name" data-label="имя" aria-describedby="fb_name_error">
+                        <span class="field_error" id="fb_name_error" role="alert"></span>
+                    </div>
+                    <div class="form_field">
+                        <label for="fb_email">Электронная почта</label>
+                        <input type="email" id="fb_email" name="email" placeholder="name@example.com"
+                               data-validate="email" aria-describedby="fb_email_error">
+                        <span class="field_error" id="fb_email_error" role="alert"></span>
+                    </div>
+                    <div class="form_field">
+                        <label for="fb_topic">Тема обращения</label>
+                        <select id="fb_topic" name="topic">
+                            <option value="question">Вопрос о товаре</option>
+                            <option value="order">Индивидуальный заказ</option>
+                            <option value="service">Сервис и гарантия</option>
+                        </select>
+                    </div>
+                    <div class="form_field">
+                        <label for="fb_message">Сообщение</label>
+                        <textarea id="fb_message" name="message" placeholder="Опишите ваш вопрос"
+                                  data-validate="message" aria-describedby="fb_message_error"></textarea>
+                        <span class="field_error" id="fb_message_error" role="alert"></span>
+                    </div>
+                    <label class="form_check">
+                        <input type="checkbox" id="fb_agree" name="agree"
+                               data-validate="agree" aria-describedby="fb_agree_error">
+                        Согласен на обработку персональных данных
+                    </label>
+                    <span class="field_error" id="fb_agree_error" role="alert"></span>
+                    <button type="submit">Отправить сообщение</button>
+                    <p class="form_status" role="status"></p>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer_links">
+            <div class="about">
+                <h2>О компании</h2>
+                <ul>
+                    <li><a href="contacts.html">Контакты</a></li>
+                    <li><a href="404.html">Сервис</a></li>
+                    <li><a href="404.html">Карьера</a></li>
+                </ul>
+            </div>
+
+            <div class="help">
+                <h2>Помощь</h2>
+                <ul>
+                    <li><a href="404.html">Справка</a></li>
+                    <li><a href="contacts.html">Поддержка</a></li>
+                </ul>
+            </div>
+        </div>
+        <p class="copyright">
+            Юридический адрес: город Санкт-Петербург, улица Пушкина, дом Колотушкина
+        </p>
+    </footer>
+
+    <script src="common.js"></script>
+    <script src="forms.js"></script>
+</body>
+</html>
